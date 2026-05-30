@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F8FAFC;        /* 60% Background */
+  --color-navy: #1E3A8A;         /* 30% Structure & Text */
+  --color-sky: #3B82F6;          /* 10% CTA / Action Elements */
+  --color-sage: #10B981;         /* 5% Success / Accent */
+  --color-coral: #F59E0B;        /* 5% Critical Highlights */
+  
+  --color-navy-dark: #172554;
+  --color-navy-light: #EFF6FF;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-cream);
+  color: #334155;
+  margin: 0;
+}
+
+.font-heading {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Custom Scrollbar for study areas */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
