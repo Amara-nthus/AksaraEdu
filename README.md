@@ -1,16 +1,24 @@
-# React + Vite
+# UTBK & TKA Learning Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Platform pembelajaran modern yang dirancang untuk membantu siswa mempersiapkan diri menghadapi ujian UTBK dan TKA (SMP/SMA) dengan sistem pencatatan yang terstruktur dan efisien.
 
-Currently, two official plugins are available:
+## 🚀 Fitur Utama
+- **Multi-Level Learning:** Materi terstruktur berdasarkan jenjang pendidikan (SMP & SMA) dan kategori ujian (UTBK & TKA).
+- **Modern UI/UX:** Desain antarmuka bersih dan responsif yang fokus pada kenyamanan belajar.
+- **Secure Authentication:** Sistem login dan sign-up yang aman untuk mempersonalisasi pengalaman belajar.
+- **Optimized Search:** Memudahkan pencarian materi spesifik dengan cepat.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠 Teknologi yang Digunakan
+Proyek ini dibangun dengan *tech stack* modern untuk performa tinggi:
+- **Frontend:** React.js (Vite)
+- **Styling:** Tailwind CSS (v4)
+- **State Management:** React Context API
+- **Build Tool:** Vite
+- **Version Control:** Git & GitHub
 
-## React Compiler
+## 📋 Cara Penggunaan
+Untuk menjalankan proyek ini di komputermu, ikuti langkah berikut:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone repository ini:**
+```bash
+   git clone [https://github.com/Amaran-thus/UTBK_TKA_Hackaton.git](https://github.com/Amaran-thus/UTBK_TKA_Hackaton.git)
